@@ -21,7 +21,7 @@ Check for breaking changes.
 > ### Special note on versioning
 > Please read [semantic versioning](https://semver.org) if you're aren't familiar with semantic versioning. A semantic version includes 3 parts - major.minor.patch e.g. 2.1.0. If the new changes **aren't** compatible with previous versions, then we bump the major version e.g. 2.1.0 => 3.0.0. If the new changes **are** compatible with the previous versions, then we bump the minor version only e.g. 2.1.0 => 2.2.0. We don't usually bump patch versions.
 
-1. [Compare the `main` branch to the `release-candidate` candidate branch](https://github.com/cloudfoundry/cf-deployment/compare/main...release-candidate).
+1. [Compare the `main` branch to the `release-candidate` candidate branch](https://github.com/cloudfoundry/cf-acceptance-tests/compare/main...release-candidate).
 2. Read through each commit and determine if any of them represent breaking changes.
 
 **Examples of breaking changes:**
