@@ -39,7 +39,7 @@ In this step we will assign a new version # to the release.
 ### Major Release
 If there are breaking changes, then,
 
-1. Trigger [the ship-it-major job](https://concourse.wg-ard.ci.cloudfoundry.org/teams/main/pipelines/cf-deployment/jobs/ship-it-major/builds/latest) in the CATs pipeline.
+1. Trigger [the ship-it-major job](https://concourse.wg-ard.ci.cloudfoundry.org/teams/main/pipelines/cats/jobs/ship-it-major) in the CATs pipeline.
   1. Click on **+** on the top right and watch the build execute.
 1. Once successfully completed, note down the version # it prints out, e.g. `7.0.0`.
 
@@ -48,7 +48,7 @@ If there are breaking changes, then,
 ### Minor Release
 If there are no breaking changes, then
 
-1. Trigger [the ship-it-minor job](https://concourse.wg-ard.ci.cloudfoundry.org/teams/main/pipelines/cf-deployment/jobs/ship-it-minor/builds/latest) in the CATs pipeline.
+1. Trigger [the ship-it-minor job](https://concourse.wg-ard.ci.cloudfoundry.org/teams/main/pipelines/cats/jobs/ship-it-minor) in the CATs pipeline.
   1. Click on **+** on the top right and watch the build execute.
 1. Once successfully completed, note down the version # it prints out, e.g. `6.8.0`.
 
